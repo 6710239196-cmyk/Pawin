@@ -1,0 +1,47 @@
+.banner{
+    width: 100%;
+    max-width: 100%;
+}
+
+.banner img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.round-btn{
+    padding: 10px 20px;
+    background-color: rgb(70, 1, 104);
+    border-radius: 50px;
+    text-size-adjust: 18px;
+    color: #ffffff;
+}
+
+.navbar{
+    background: #b91bd2;
+    padding: 12px;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a{
+    color: #ffeb0a;
+    text-decoration: none;
+}
+
+.navbar a:hover{
+    color: #dc5ced;
+}
+
+body{
+    font-size: 20px;
+    background-color: #fff0b2;
+}
+
+h1{
+    color: #44044b;
+}
+
+h2{
+    color: #ffd900;
+}
